@@ -53,18 +53,6 @@
 
 </div>
 
-## Estadísticas
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=lauramarin3131&show_icons=true&hide_border=false&bg_color=f5efe6&title_color=8a7a63&text_color=5c5347&icon_color=b8a88f&border_color=d8c3a5" alt="Estadísticas de GitHub de Laura" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauramarin3131&layout=compact&hide_border=false&bg_color=f5efe6&title_color=8a7a63&text_color=5c5347&border_color=d8c3a5" alt="Lenguajes más usados" height="165">
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=lauramarin3131&background=f5efe6&border=d8c3a5&stroke=d8c3a5&ring=8a7a63&fire=b8a88f&currStreakNum=5c5347&sideNums=5c5347&currStreakLabel=8a7a63&sideLabels=8a7a63&dates=8a7a63" alt="Racha de contribuciones" height="165">
-
-</div>
 
 ---
 
