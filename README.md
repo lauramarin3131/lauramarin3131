@@ -22,7 +22,7 @@
 - Estudio **Ingeniería del Software** en la Universidad de Málaga.
 - Realicé un Erasmus en **South East Technological University** (Irlanda).
 - Me interesan el **desarrollo backend**, los **datos** y la **inteligencia artificial**.
-- Ahora mismo estoy aprendiendo **alemán** y construyendo proyectos personales cada día.
+- Construyendo proyectos personales cada día.
 - Fuera del código: ciclismo, running y lectura.
 
 ## Proyectos destacados
