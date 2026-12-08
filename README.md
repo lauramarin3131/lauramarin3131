@@ -6,7 +6,6 @@
 
 <img src="https://img.shields.io/badge/Universidad_de_Málaga-ETSI_Informática-d8c3a5?style=flat-square&labelColor=f5efe6" alt="Universidad de Málaga">
 <img src="https://img.shields.io/badge/Erasmus-South_East_Technological_University-d8c3a5?style=flat-square&labelColor=f5efe6" alt="Erasmus">
-<img src="https://img.shields.io/badge/Aprendiendo-Alemán-d8c3a5?style=flat-square&labelColor=f5efe6" alt="Aprendiendo alemán">
 
 <br><br>
 
