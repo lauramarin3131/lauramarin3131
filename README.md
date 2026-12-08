@@ -4,7 +4,7 @@
 
 **Estudiante de Ingeniería del Software · Backend · Datos · IA**
 
-<img src="https://img.shields.io/badge/Universidad_de_Málaga-?style=flat-square&labelColor=f5efe6" alt="Universidad de Málaga">
+<img src="https://img.shields.io/badge/Universidad_de_M%C3%A1laga-d8c3a5?style=flat-square&labelColor=f5efe6" alt="Universidad de Málaga">
 
 <br><br>
 
