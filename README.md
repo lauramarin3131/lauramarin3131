@@ -37,31 +37,21 @@
 
 ## Tech stack
 
+<div align="center">
+
 **Lenguajes**
 
-<img src="https://img.shields.io/badge/Java-b8a88f?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Python-b8a88f?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-b8a88f?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/Kotlin-b8a88f?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-<img src="https://img.shields.io/badge/C-b8a88f?style=flat-square&logo=c&logoColor=white" alt="C">
-<img src="https://img.shields.io/badge/C%2B%2B-b8a88f?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/SQL-b8a88f?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+<p align="center"><img src="https://img.shields.io/badge/Java-b8a88f?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Python-b8a88f?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-b8a88f?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Kotlin-b8a88f?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/C-b8a88f?style=for-the-badge&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/C%2B%2B-b8a88f?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/SQL-b8a88f?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"></p>
 
 **Backend y datos**
 
-<img src="https://img.shields.io/badge/Spring_Boot-b8a88f?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
-<img src="https://img.shields.io/badge/REST_APIs-b8a88f?style=flat-square" alt="REST APIs">
-<img src="https://img.shields.io/badge/MySQL-b8a88f?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/PostgreSQL-b8a88f?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Docker-b8a88f?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<p align="center"><img src="https://img.shields.io/badge/Spring_Boot-b8a88f?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/REST_APIs-b8a88f?style=for-the-badge" alt="REST APIs"> <img src="https://img.shields.io/badge/MySQL-b8a88f?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/PostgreSQL-b8a88f?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Docker-b8a88f?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"></p>
 
 **Herramientas**
 
-<img src="https://img.shields.io/badge/Git-b8a88f?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub_Actions-b8a88f?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/JUnit-b8a88f?style=flat-square&logo=junit5&logoColor=white" alt="JUnit">
-<img src="https://img.shields.io/badge/Postman-b8a88f?style=flat-square&logo=postman&logoColor=white" alt="Postman">
-<img src="https://img.shields.io/badge/LaTeX-b8a88f?style=flat-square&logo=latex&logoColor=white" alt="LaTeX">
+<p align="center"><img src="https://img.shields.io/badge/Git-b8a88f?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub_Actions-b8a88f?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/JUnit-b8a88f?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit"> <img src="https://img.shields.io/badge/Postman-b8a88f?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"> <img src="https://img.shields.io/badge/LaTeX-b8a88f?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX"></p>
+
+</div>
 
 ## Estadísticas
 
