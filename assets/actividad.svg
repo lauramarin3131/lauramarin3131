@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="638" height="238" rx="14" fill="#f5efe6" stroke="#d8c3a5"/>
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#8a7a63">Mi actividad en GitHub</text>
+  <text x="32" y="82" font-size="32" font-weight="700" fill="#5c5347">144</text>
+  <text x="32" y="104" font-size="13" fill="#8a7a63">commits en repositorios públicos</text>
+  <text x="300" y="82" font-size="32" font-weight="700" fill="#5c5347">36</text>
+  <text x="300" y="104" font-size="13" fill="#8a7a63">commits en mi proyecto más activo</text>
+  <text x="32" y="142" font-size="13" font-weight="600" fill="#8a7a63">Lenguajes más utilizados</text>
+  <rect x="32" y="156" width="576" height="16" rx="8" fill="#e7dcc8"/>
+  <rect x="32" y="156" width="384" height="16" rx="8" fill="#b8a88f"/>
+  <rect x="416" y="156" width="128" height="16" fill="#cbb894"/>
+  <rect x="544" y="156" width="64" height="16" rx="8" fill="#d8c3a5"/>
+  <circle cx="40" cy="196" r="5" fill="#b8a88f"/><text x="52" y="200" font-size="13" fill="#5c5347">JavaScript · 67%</text>
+  <circle cx="220" cy="196" r="5" fill="#cbb894"/><text x="232" y="200" font-size="13" fill="#5c5347">Kotlin · 22%</text>
+  <circle cx="360" cy="196" r="5" fill="#d8c3a5"/><text x="372" y="200" font-size="13" fill="#5c5347">Java · 11%</text>
+</svg>
