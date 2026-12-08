@@ -2,7 +2,7 @@
 
 # Laura Marín
 
-**Estudiante de Ingeniería del Software · Backend · Datos · IA**
+**Estudiante de Ingeniería del Software**
 
 
 <br><br>
@@ -19,7 +19,6 @@
 
 - Estudio **Ingeniería del Software** en la Universidad de Málaga.
 - Realicé un Erasmus en **South East Technological University** (Irlanda).
-- Me interesan el **desarrollo backend**, los **datos** y la **inteligencia artificial**.
 - Construyendo proyectos personales cada día.
 - Fuera del código: ciclismo, running y lectura.
 
