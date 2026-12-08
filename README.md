@@ -8,7 +8,7 @@
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/laura-mar%C3%ADn-oc%C3%B3n-a80601310/"><img src="https://img.shields.io/badge/LinkedIn-8a7a63?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/laura-mar%C3%ADn-a80601310/"><img src="https://img.shields.io/badge/LinkedIn-8a7a63?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://x.com/lauramaaarin"><img src="https://img.shields.io/badge/X-8a7a63?style=flat-square&logo=x&logoColor=white" alt="X"></a>
 <a href="https://github.com/lauramarin3131"><img src="https://img.shields.io/badge/GitHub-8a7a63?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 
