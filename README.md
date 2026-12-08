@@ -54,7 +54,7 @@
 
 <div align="center">
 
-<img src="assets/estadisticas.svg" alt="Estadísticas de GitHub de Laura" width="640">
+<img src="assets/actividad.svg" alt="Estadísticas de GitHub de Laura" width="640">
 
 </div>
 
