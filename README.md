@@ -52,6 +52,14 @@
 </div>
 
 
+## Estadísticas
+
+<div align="center">
+
+<img src="assets/estadisticas.svg" alt="Estadísticas de GitHub de Laura" width="640">
+
+</div>
+
 ---
 
 <div align="center">
