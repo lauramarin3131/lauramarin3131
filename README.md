@@ -34,7 +34,6 @@
 | [setu-service-app](https://github.com/lauramarin3131/setu-service-app) | Aplicación de servicios desarrollada durante mi Erasmus | Java |
 | [wad2-api-labs](https://github.com/lauramarin3131/wad2-api-labs) | Laboratorios de APIs web y desarrollo full-stack | JavaScript |
 
-> También tengo proyectos personales en curso en repositorios privados: una herramienta para medir el consumo energético de programas, un mini lenguaje de programación propio y una app para aprender alemán.
 
 ## Tech stack
 
@@ -63,6 +62,19 @@
 <img src="https://img.shields.io/badge/JUnit-b8a88f?style=flat-square&logo=junit5&logoColor=white" alt="JUnit">
 <img src="https://img.shields.io/badge/Postman-b8a88f?style=flat-square&logo=postman&logoColor=white" alt="Postman">
 <img src="https://img.shields.io/badge/LaTeX-b8a88f?style=flat-square&logo=latex&logoColor=white" alt="LaTeX">
+
+## Estadísticas
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=lauramarin3131&show_icons=true&hide_border=false&bg_color=f5efe6&title_color=8a7a63&text_color=5c5347&icon_color=b8a88f&border_color=d8c3a5" alt="Estadísticas de GitHub de Laura" height="165">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauramarin3131&layout=compact&hide_border=false&bg_color=f5efe6&title_color=8a7a63&text_color=5c5347&border_color=d8c3a5" alt="Lenguajes más usados" height="165">
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=lauramarin3131&background=f5efe6&border=d8c3a5&stroke=d8c3a5&ring=8a7a63&fire=b8a88f&currStreakNum=5c5347&sideNums=5c5347&currStreakLabel=8a7a63&sideLabels=8a7a63&dates=8a7a63" alt="Racha de contribuciones" height="165">
+
+</div>
 
 ---
 
